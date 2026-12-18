@@ -1,0 +1,48 @@
+name: Contribution hors GitHub
+description: Ajoute une contribution faite ailleurs (Apple Feedback, forum, liste de diffusion…) à la section « Contributions en amont ». Réservé au propriétaire du dépôt.
+title: "Contribution : "
+labels: [contribution]
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Plateforme
+      description: Nom affiché dans la section, par exemple « Apple Feedback ».
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Titre
+      description: Ignoré si la contribution est privée.
+  - type: input
+    id: url
+    attributes:
+      label: Lien
+      description: Adresse https publique. Ignorée si la contribution est privée.
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      description: Format AAAA-MM-JJ.
+      placeholder: "2026-12-18"
+  - type: dropdown
+    id: state
+    attributes:
+      label: État
+      options:
+        - ouvert
+        - accepté
+        - refusé
+    validations:
+      required: true
+  - type: dropdown
+    id: private
+    attributes:
+      label: Privé
+      description: Oui = seuls la plateforme et un compteur sont publiés, sans titre, lien ni numéro.
+      options:
+        - oui
+        - non
+    validations:
+      required: true
