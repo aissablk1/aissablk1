@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="100" viewBox="0 0 360 100" role="img" aria-label="vibeislandapp/vibe-island : [Bug] AskUserQuestion (Claude Code) — multi-question wizard crashes with &quot;undefined is not an object (evaluating 'H.map')&quot; and is flattened into a single screen (accepté, 25 juin 2026 · ★ 165)">
+  <rect width="360" height="100" fill="#0A0A0A"/>
+  <rect x="0.5" y="0.5" width="359" height="99" fill="none" stroke="#262626"/>
+  <text x="20" y="28" font-family="monospace" font-size="12" fill="#FAFAFA">vibeislandapp/vibe-island</text>
+  <text x="20" y="50" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8A8A8A">[Bug] AskUserQuestion (Claude Code) —</text>
+  <text x="20" y="66" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8A8A8A">multi-question wizard crashes with &quot;undefined is …</text>
+  <text x="20" y="86" font-family="monospace" font-size="9" fill="#8A8A8A">ACCEPTÉ · ISSUE · 25 juin 2026 · ★ 165</text>
+</svg>

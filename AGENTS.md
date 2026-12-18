@@ -27,11 +27,14 @@ assets/m/**                    Variantes mobiles de tout ce qui précède, GÉN�
 assets/l/**                    Miroir en thème clair de TOUS les SVG (y compris m/), GÉNÉRÉ par light.mjs en dernier
 assets/cofonde.svg             Lien ParleCitoyen sous « Ce que je fais », GÉNÉRÉ par doing.mjs
 assets/pulse.svg, m/pulse.svg  Statistiques GitHub, GÉNÉRÉES chaque jour par la CI
-assets/upstream/*.svg          « Mergé en amont » (PR acceptées dans des projets tiers), GÉNÉRÉES chaque jour par la CI
+assets/upstream/*.svg          « Contributions en amont » (projets tiers : fusionné, accepté, en cours, ailleurs), GÉNÉRÉES chaque jour par la CI
+contributions.json             Contributions hors GitHub (les privées sans titre ni lien), alimenté par contribution.yml
 scripts/panels/                Générateurs (un fichier par élément, jetons partagés dans tokens.mjs)
 scripts/generate-pulse.mjs     Générateur des statistiques (API GraphQL GitHub)
-scripts/generate-upstream.mjs  Générateur « Mergé en amont » (API GraphQL GitHub)
-.github/workflows/dashboard.yml  Pulse, « Mergé en amont » puis panneaux et thème clair, commit automatique
+scripts/generate-upstream.mjs  Générateur « Contributions en amont » (API GraphQL GitHub + contributions.json)
+scripts/add-contribution.mjs   Ajoute à contributions.json l'entrée d'une issue « Contribution hors GitHub »
+.github/workflows/dashboard.yml  Pulse, « Contributions en amont » puis panneaux et thème clair, commit automatique
+.github/workflows/contribution.yml  Issue « Contribution hors GitHub » du propriétaire : ajout à contributions.json, fermeture, relance de dashboard
 .github/workflows/snake.yml      Serpent de contributions, publié sur la branche `output`
 ```
 
@@ -40,7 +43,7 @@ scripts/generate-upstream.mjs  Générateur « Mergé en amont » (API GraphQL G
 ```bash
 npm run panels                 # régénère les SVG GÉNÉRÉS, leur miroir clair (assets/l/) et les blocs DOING, PROJECTS, EXPLORE, CONTACT du README
 GITHUB_TOKEN=… npm run pulse   # régénère pulse.svg et m/pulse.svg
-GITHUB_TOKEN=… node scripts/generate-upstream.mjs   # régénère « Mergé en amont »
+GITHUB_TOKEN=… node scripts/generate-upstream.mjs   # régénère « Contributions en amont »
 ```
 
 Sans `GITHUB_TOKEN` valide, `pulse` écrit volontairement un état de repli (« — »). **Ne committe jamais ce repli** :
@@ -91,7 +94,7 @@ restaure `assets/pulse.svg` et `assets/m/pulse.svg`, la CI les régénère avec 
    vérifie le rendu (voir ci-dessous).
 7. **Chaque élément cliquable** est un SVG séparé entouré de `<a href>` dans le README (un lien dans un SVG affiché via
    `<img>` ne fonctionne pas).
-8. **« Mergé en amont » = contributions externes uniquement.** Le filtre est l'`authorAssociation` donné par GitHub
+8. **« Contributions en amont » = contributions externes uniquement.** Le filtre est l'`authorAssociation` donné par GitHub
    (`CONTRIBUTOR`, `FIRST_TIME_CONTRIBUTOR`, `FIRST_TIMER`, `NONE`). N'ajoute jamais de PR vers les dépôts du propriétaire
    ou de ses organisations (`OWNER`, `MEMBER`, `COLLABORATOR`), même pour gonfler la liste.
 

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img" aria-label="Mergé en amont : 2 pull requests acceptées dans des projets tiers.">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img" aria-label="Contributions en amont : 2 pull request fusionnée(s), 3 issue(s) acceptée(s), 4 projet(s) en cours, 1 contribution(s) hors GitHub.">
   <rect width="880" height="64" fill="#FAFAFA"/>
   <rect x="0.5" y="0.5" width="879" height="63" fill="none" stroke="#D4D4D4"/>
-  <text x="40" y="38" font-family="monospace" font-size="11" letter-spacing="4" fill="#5C5C5C">MERGÉ EN AMONT</text>
-  <text x="840" y="38" text-anchor="end" font-family="monospace" font-size="11" fill="#5C5C5C">02 PR ACCEPTÉES · PROJETS TIERS</text>
+  <text x="40" y="38" font-family="monospace" font-size="11" letter-spacing="4" fill="#5C5C5C">CONTRIBUTIONS EN AMONT</text>
+  <text x="840" y="38" text-anchor="end" font-family="monospace" font-size="11" fill="#5C5C5C">2 FUSIONNÉ · 3 ACCEPTÉ · 4 EN COURS · 1 AILLEURS</text>
 </svg>
