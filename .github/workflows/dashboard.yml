@@ -21,7 +21,8 @@ jobs:
       - run: node scripts/generate-pulse.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      # PR de aissablk1 mergées dans des projets tiers (authorAssociation externe uniquement).
+      # Contributions en amont : PR, issues et discussions de aissablk1 dans des projets tiers
+      # (authorAssociation externe uniquement) et contributions.json.
       - run: node scripts/generate-upstream.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
