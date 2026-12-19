@@ -113,8 +113,9 @@ const tag = (row) => `${row.state} · ${row.kind}`;
 const label = (row) => `${row.project} : ${row.text} (${[row.state.toLowerCase(), meta(row)].filter(Boolean).join(", ")})`;
 
 const total = groups.reduce((s, g) => s + g.length, 0);
-const summary = [`${merged.length} FUSIONNÉ`, `${accepted.length} ACCEPTÉ`, `${pending.length} EN COURS`, `${others.length} AILLEURS`].join(" · ");
-const headLabel = `Contributions en amont : ${merged.length} pull request fusionnée(s), ${accepted.length} issue(s) acceptée(s), ${pending.length} projet(s) en cours, ${others.length} contribution(s) hors GitHub.`;
+const pl = (n, one, many) => `${n} ${n > 1 ? many : one}`;
+const summary = [pl(merged.length, "FUSIONNÉ", "FUSIONNÉS"), pl(accepted.length, "ACCEPTÉ", "ACCEPTÉS"), `${pending.length} EN COURS`, `${others.length} AILLEURS`].join(" · ");
+const headLabel = `Contributions en amont : ${pl(merged.length, "pull request fusionnée", "pull requests fusionnées")}, ${pl(accepted.length, "issue acceptée", "issues acceptées")}, ${pl(pending.length, "projet en cours", "projets en cours")}, ${pl(others.length, "contribution hors GitHub", "contributions hors GitHub")}.`;
 
 for (const dir of [`${ASSETS}/upstream`, `${ASSETS}/m/upstream`]) {
   await mkdir(dir, { recursive: true });
@@ -126,7 +127,7 @@ await writeFile(`${ASSETS}/upstream/head.svg`, svg(880, 64, headLabel, `  <text 
   <text x="840" y="38" text-anchor="end" ${M} font-size="11" fill="${MUTED}">${esc(summary)}</text>
 `));
 await writeFile(`${ASSETS}/m/upstream/head.svg`, svg(360, 56, headLabel, `  <text x="20" y="34" ${M} font-size="10" letter-spacing="3" fill="${MUTED}">EN AMONT</text>
-  <text x="340" y="34" text-anchor="end" ${M} font-size="10" fill="${MUTED}">${esc(`${total} CONTRIBUTIONS`)}</text>
+  <text x="340" y="34" text-anchor="end" ${M} font-size="10" fill="${MUTED}">${esc(pl(total, "CONTRIBUTION", "CONTRIBUTIONS"))}</text>
 `));
 
 // Une rangée par ligne, cliquable quand elle a un lien.
