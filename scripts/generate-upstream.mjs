@@ -66,7 +66,7 @@ const merged = items
   .sort(byDate);
 const accepted = items
   .filter((n) => n.__typename === "Issue" && n.state === "CLOSED" && n.stateReason === "COMPLETED")
-  .map((n) => ({ project: n.repository.nameWithOwner, kind: "ISSUE", text: n.title, state: "ACCEPTÉ", date: n.closedAt, stars: n.repository.stargazerCount, url: n.url }))
+  .map((n) => ({ project: n.repository.nameWithOwner, kind: "ISSUE", text: n.title, state: "ACCEPTÉ", date: n.closedAt, url: n.url }))
   .sort(byDate);
 
 // En cours : regroupé par projet, avec un compteur par type, jamais les titres.
@@ -82,7 +82,6 @@ const pending = Object.values(groupBy(open, (n) => n.repository.nameWithOwner))
       text: counts.map(([c, w]) => (w === "PR" ? `${c} PR` : plural(c, w))).join(", "),
       state: "EN COURS",
       date: list.map((n) => n.createdAt).sort().at(-1),
-      stars: repo.stargazerCount,
       url: `https://github.com/search?q=${encodeURIComponent(`repo:${repo.nameWithOwner} author:${LOGIN} is:open`)}&type=${counts.length === 1 && counts[0][1] === "discussion" ? "discussions" : "issues"}`,
     };
   })

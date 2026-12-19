@@ -17,8 +17,7 @@ Dépôt de profil GitHub de **Aïssa BELKOUSSA** (`aissablk1/aissablk1`) : GitHu
 
 ```
 README.md                      Page affichée par GitHub (blocs DOING, PROJECTS, UPSTREAM, EXPLORE, PULSE, CONTACT injectés)
-assets/hero.svg, story.svg,    Grands panneaux desktop 880 px, ÉCRITS À LA MAIN
-  process.svg
+assets/hero.svg, story.svg     Grands panneaux desktop 880 px, ÉCRITS À LA MAIN
 assets/doing.svg, contact.svg  Grands panneaux desktop 880 px, GÉNÉRÉS
 assets/explore/row-N.svg       Rangées « Ce que j'explore » 880 px (deux panneaux par SVG), GÉNÉRÉES
 assets/projects/*.svg          Cartes projets, demi-grille 440 px, GÉNÉRÉES
@@ -53,7 +52,7 @@ restaure `assets/pulse.svg` et `assets/m/pulse.svg`, la CI les régénère avec 
 
 - **Un texte d'un panneau généré** : modifie le générateur dans `scripts/panels/`, puis `npm run panels`.
   Ne modifie jamais un SVG généré à la main : la CI l'écraserait.
-- **Un texte de hero, story ou process** : modifie le SVG desktop **et** sa version mobile dans `scripts/panels/mobile.mjs`.
+- **Un texte de hero ou story** : modifie le SVG desktop **et** sa version mobile dans `scripts/panels/mobile.mjs`.
 - **Une carte projet** : édite `cards` dans `scripts/panels/projects.mjs` (le README suit automatiquement).
   Garde un nombre pair d'éléments pour remplir les rangées. Uniquement des dépôts **publics** et existants : vérifie avec `curl -s https://api.github.com/repos/aissablk1/<nom>`
   (HTTP 200 et `"private": false`).

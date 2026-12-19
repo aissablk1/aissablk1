@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" role="img" aria-label="Ce que je fais : je construis, j'audite, je co-fonde.">
-  <rect width="360" height="480" fill="#FAFAFA"/>
-  <rect x="0.5" y="0.5" width="359" height="479" fill="none" stroke="#D4D4D4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="462" viewBox="0 0 360 462" role="img" aria-label="Ce que je fais : je construis, j'audite, je co-fonde.">
+  <rect width="360" height="462" fill="#FAFAFA"/>
+  <rect x="0.5" y="0.5" width="359" height="461" fill="none" stroke="#D4D4D4"/>
   <text x="20" y="40" font-family="monospace" font-size="10" letter-spacing="3" fill="#5C5C5C">CE QUE JE FAIS</text>
   <text x="340" y="40" text-anchor="end" font-family="monospace" font-size="10" fill="#5C5C5C">TROIS GESTES</text>
   <text x="20" y="68" font-family="monospace" font-size="10" letter-spacing="3" fill="#5C5C5C">01</text>
@@ -18,7 +18,6 @@
   <text x="20" y="355" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#5C5C5C">ParleCitoyen, une plateforme citoyenne, pour</text>
   <text x="20" y="374" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#5C5C5C">que ce que je code serve au-delà de moi.</text>
   <line x1="20" y1="394.5" x2="340" y2="394.5" stroke="#D4D4D4"/>
-  <text x="20" y="420" font-family="monospace" font-size="10" letter-spacing="3" fill="#0A0A0A">DE A À Z</text>
-  <text x="20" y="438" font-family="monospace" font-size="10" letter-spacing="3" fill="#0A0A0A">BUILDER &amp; CONSULTANT</text>
-  <text x="20" y="456" font-family="monospace" font-size="10" letter-spacing="3" fill="#0A0A0A">RIEN N'EST IMPOSSIBLE</text>
+  <text x="20" y="420" font-family="monospace" font-size="10" letter-spacing="3" fill="#0A0A0A">BUILDER &amp; CONSULTANT</text>
+  <text x="20" y="438" font-family="monospace" font-size="10" letter-spacing="3" fill="#0A0A0A">RIEN N'EST IMPOSSIBLE</text>
 </svg>
