@@ -23,7 +23,7 @@ cols.forEach(([n, title, lines], i) => {
   lines.forEach((l, j) => (s += `  <text x="${x}" y="${150 + j * 20}" ${F} font-size="13" fill="${MUTED}">${esc(l)}</text>\n`));
 });
 s += `  <line x1="40" y1="224.5" x2="840" y2="224.5" stroke="${LINE}"/>
-  <text x="40" y="252" ${M} font-size="11" letter-spacing="3" fill="${INK}">${esc("DE A À Z · BUILDER & CONSULTANT · RIEN N'EST IMPOSSIBLE")}</text>
+  <text x="40" y="252" ${M} font-size="11" letter-spacing="3" fill="${INK}">${esc("BUILDER & CONSULTANT · RIEN N'EST IMPOSSIBLE")}</text>
 </svg>
 `;
 await writeFile(`${ASSETS}/doing.svg`, s);

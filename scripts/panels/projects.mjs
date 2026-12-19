@@ -8,7 +8,6 @@ const cards = [
   { file: "speckitlab", name: "speckitlab", desc: "Spec-Driven Development pour Claude Code.", tags: ["TYPESCRIPT", "CLAUDE CODE"], href: "https://github.com/aissablk1/speckitlab" },
   { file: "cupel", name: "cupel", desc: "Audit local des skills d'agents IA.", tags: ["AUDIT", "AGENTS"], href: "https://github.com/aissablk1/cupel" },
   { file: "communikey", name: "communikey", desc: "Bus de messages chiffré pour agents de code.", tags: ["GO", "CHIFFREMENT"], href: "https://github.com/aissablk1/communikey" },
-  { file: "prochain", name: "Le prochain", desc: "En construction. Il sortira quand il sera prêt, pas avant.", tags: ["BIENTÔT"], soon: true },
 ];
 
 const svg = (W, H, i, c, body) => {

@@ -18,7 +18,6 @@ const tiles = [
   { file: "mail", label: "ÉCRIRE", sub: "aissabelkoussa.fr/contact", glyph: MAIL, href: "https://www.aissabelkoussa.fr/contact", alt: "Écrire : formulaire de contact" },
   { file: "site", label: "SITE", sub: "aissabelkoussa.fr", glyph: GLOBE, href: "https://www.aissabelkoussa.fr", alt: "Site : aissabelkoussa.fr" },
   { file: "linkedin", label: "LINKEDIN", sub: "linkedin.com/in/aissabelkoussa", glyph: await icon("linkedin@10.4.0"), href: "https://www.linkedin.com/in/aissabelkoussa", alt: "LinkedIn : in/aissabelkoussa" },
-  { file: "github", label: "GITHUB", sub: "github.com/aissablk1", glyph: await icon("github"), href: "https://github.com/aissablk1", alt: "GitHub : @aissablk1" },
 ];
 
 const tile = (W, H, i, t, body) => {
