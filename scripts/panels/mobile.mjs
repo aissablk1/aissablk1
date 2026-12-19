@@ -73,22 +73,6 @@ await panel("Mon histoire : passionné depuis mes 2 ans.")
   .gap(8).text("Je prends ce qui coince, j'en fais un outil qui travaille à ma place. Et à la vôtre.", { lh: 20 })
   .done("story");
 
-// De A à Z : chaîne verticale
-await panel("De A à Z : idée, charte, architecture, build, déploiement.")
-  .kicker("DE A À Z")
-  .raw((y0) => {
-    let y = y0 + 20, svg = "";
-    ["IDÉE", "CHARTE", "ARCHITECTURE", "BUILD", "DÉPLOIEMENT"].forEach((step, i) => {
-      if (i) { svg += `  <text x="${W / 2}" y="${y + 17}" text-anchor="middle" ${M} font-size="14" fill="${MUTED}">↓</text>\n`; y += 24; }
-      svg += `  <rect x="${PAD + 0.5}" y="${y + 0.5}" width="${INNER - 1}" height="39" fill="none" stroke="${LINE}"/>\n`;
-      svg += `  <text x="${W / 2}" y="${y + 24}" text-anchor="middle" ${M} font-size="12" fill="${INK}">${esc(step)}</text>\n`;
-      y += 40;
-    });
-    return { y, svg };
-  })
-  .gap(12).text("Tout, seul, de bout en bout — de la première idée au déploiement.", { lh: 19 })
-  .done("process");
-
 // Ce que je fais : trois blocs empilés
 const doing = panel("Ce que je fais : je construis, j'audite, je co-fonde.").kicker("CE QUE JE FAIS", "TROIS GESTES");
 [
@@ -99,7 +83,7 @@ const doing = panel("Ce que je fais : je construis, j'audite, je co-fonde.").kic
   if (i) doing.rule(20);
   doing.gap(8).mono([n], { size: 10, ls: 3, lh: 20 }).text(title, { size: 20, bold: true, color: INK, lh: 30 }).gap(2).text(desc, { lh: 19 });
 });
-await doing.rule(20).gap(8).mono(["DE A À Z", "BUILDER & CONSULTANT", "RIEN N'EST IMPOSSIBLE"], { size: 10, ls: 3, color: INK, lh: 18 }).done("doing");
+await doing.rule(20).gap(8).mono(["BUILDER & CONSULTANT", "RIEN N'EST IMPOSSIBLE"], { size: 10, ls: 3, color: INK, lh: 18 }).done("doing");
 
 // Me parler
 await panel("Me parler : quelqu'un qui ne lâche jamais rien, tout en restant à l'écoute.")

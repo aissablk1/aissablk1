@@ -1,4 +1,4 @@
-// Régénère tous les panneaux statiques (npm run panels). Hero, story et process desktop sont écrits à la main.
+// Régénère tous les panneaux statiques (npm run panels). Hero et story desktop sont écrits à la main.
 // Pulse (desktop + mobile) reste généré par scripts/generate-pulse.mjs via le workflow dashboard.
 await import("./doing.mjs");
 await import("./projects.mjs");
