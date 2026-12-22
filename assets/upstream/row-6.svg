@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="72" viewBox="0 0 880 72" role="img" aria-label="yetanotherbrowser/yab : 18 issues, 1 discussion (en cours, 15 déc. 2026)">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="72" viewBox="0 0 880 72" role="img" aria-label="vibeislandapp/vibe-island : [Bug] AskUserQuestion (Claude Code) — multi-question wizard crashes with &quot;undefined is not an object (evaluating 'H.map')&quot; and is flattened into a single screen (accepté, 25 juin 2026)">
   <rect width="880" height="72" fill="#0A0A0A"/>
   <rect x="0.5" y="0.5" width="879" height="71" fill="none" stroke="#262626"/>
-  <text x="40" y="30" font-family="monospace" font-size="13" fill="#FAFAFA">yetanotherbrowser/yab</text>
-  <text x="840" y="30" text-anchor="end" font-family="monospace" font-size="11" fill="#8A8A8A">EN COURS · ISSUE + DISCUSSION</text>
-  <text x="40" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8A8A8A">18 issues, 1 discussion</text>
-  <text x="840" y="52" text-anchor="end" font-family="monospace" font-size="11" fill="#8A8A8A">15 déc. 2026</text>
+  <text x="40" y="30" font-family="monospace" font-size="13" fill="#FAFAFA">vibeislandapp/vibe-island</text>
+  <text x="840" y="30" text-anchor="end" font-family="monospace" font-size="11" fill="#8A8A8A">ACCEPTÉ · ISSUE</text>
+  <text x="40" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8A8A8A">[Bug] AskUserQuestion (Claude Code) — multi-question wizard crashes with &quot;undef…</text>
+  <text x="840" y="52" text-anchor="end" font-family="monospace" font-size="11" fill="#8A8A8A">25 juin 2026</text>
 </svg>

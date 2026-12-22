@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="56" viewBox="0 0 360 56" role="img" aria-label="Contributions en amont : 2 pull requests fusionnées, 3 issues acceptées, 4 projets en cours, 1 contribution hors GitHub.">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="56" viewBox="0 0 360 56" role="img" aria-label="Contributions en amont : 2 pull requests fusionnées, 4 issues acceptées, 4 projets en cours, 1 contribution hors GitHub.">
   <rect width="360" height="56" fill="#FAFAFA"/>
   <rect x="0.5" y="0.5" width="359" height="55" fill="none" stroke="#D4D4D4"/>
   <text x="20" y="34" font-family="monospace" font-size="10" letter-spacing="3" fill="#5C5C5C">EN AMONT</text>
-  <text x="340" y="34" text-anchor="end" font-family="monospace" font-size="10" fill="#5C5C5C">10 CONTRIBUTIONS</text>
+  <text x="340" y="34" text-anchor="end" font-family="monospace" font-size="10" fill="#5C5C5C">11 CONTRIBUTIONS</text>
 </svg>
